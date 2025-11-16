@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Page layout */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+}
+
+/* Card container */
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    width: 320px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Result text */
+#result {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Coin image */
+#img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border-radius: 50%;
+    border: 4px solid #2575fc;
+    transition: 0.3s ease;
+}
+
+/* Add animation on update */
+#img.flip {
+    transform: rotateY(360deg);
+}
+
+/* Buttons */
+button {
+    padding: 12px 25px;
+    border: none;
+    background-color: #2575fc;
+    color: white;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #6a11cb;
+    transform: scale(1.05);
+}
+</style>
+</head>
+<body>
+    <!-- <h1>Toss App</h1>
+    <br>
+    <button onclick="toss('heads')">Heads</button>
+    <button onclick="toss('tail')">Tail</button>
+    <br>
+
+
+    <h1 id="result"></h1>
+    <img id="img" width="300px" src="" > -->
+
+
+    <div class="container">
+    <h1 id="result">Choose Heads or Tails</h1>
+    <img id="img" src="" alt="coin">
+    <br>
+    <button onclick="toss('heads')">Heads</button>
+    <button onclick="toss('tail')">Tails</button>
+</div>
+    <script src="app.js"></script>
+</body>
+</html>
